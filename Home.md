@@ -1,1 +1,1 @@
-Set up instructions for this role can be found in the [README](). This wiki contains supplemental information on ways to configure Tailscale with this role.
+Set up instructions for this role can be found in the [README](https://github.com/artis3n/ansible-role-tailscale/blob/master/README.md). This wiki contains supplemental information on ways to configure Tailscale with this role.
